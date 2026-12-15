@@ -42,8 +42,8 @@ class Resume extends React.Component {
         const resumeUrl =
             language === 'EN'
             
-                ? '/Abouabdallah/Docs/ABOUABDALLAH_MA_updated_en_2.pdf'
-                : '/Abouabdallah/Docs/ABOUABDALLAH_MA_updated_en_2_french.pdf'; // Update with your actual file paths
+                ? '/Abouabdallah/Docs/abouabdallah_english_resume.pdf'
+                : '/Abouabdallah/Docs/main.pdf'; // Update with your actual file paths
 
         return (
             <>

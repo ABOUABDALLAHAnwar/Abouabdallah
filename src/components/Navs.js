@@ -14,7 +14,7 @@ const LINKS = [
     { to: "/projects", text: "Projects", inside: true, to1: "projects" },
     { to: "/resume", text: "Resume", inside: false },
     { to: "/contact", text: "Contact", inside: false },
-    { to: "/chatbot", text: "My own chatbot", inside: false },
+    //{ to: "/chatbot", text: "My own chatbot", inside: false },
 ];
 
 function openNav() {

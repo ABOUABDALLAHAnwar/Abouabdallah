@@ -6,19 +6,19 @@
 
 .header-start > h6{
     padding-left: 10%;
-    font-size: 14px;
+    font-size: 10px;
     color: #48C8F0;
 }
 
 .header-start > p{
     border-left: 4px solid #48C8F0;
     padding-left: calc(10% - 2px);
-    font-size: 23px;
+    font-size: 15px;
     color: white;
 }
 
 .column{
-    flex: 50%;
+    flex: 60%;
 }
 
 .row, .row1{
@@ -48,7 +48,7 @@
 }
 
 .about-content p{
-    font-size: 17px;
+    font-size: 13px;
 }
 
 .column > img{
