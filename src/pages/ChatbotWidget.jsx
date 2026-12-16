@@ -181,7 +181,7 @@ const SendButton = styled.button`
 `;
 
 const ChatbotWidget = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(true);
   const [messages, setMessages] = useState([
     {
       text: 'Hello, I m Anwar-Bot, LLm powered chatbot created by Anwar to help you?',

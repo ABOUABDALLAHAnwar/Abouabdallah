@@ -9,7 +9,9 @@ import Publications from "./components/home/Publications";
 //import Testimonial from "./components/home/Testimonial";
 import Projects from "./pages/Projects";
 import ContactMe from "./pages/ContactMe";
-import ChatbotPage from "./pages/chatbot_page"; // Import ChatbotPage component
+//import ChatbotPage from "./pages/chatbot_page"; // Import ChatbotPage component
+
+import Formation from "./pages/formation";
 
 const theme = {
   mainColors: {
@@ -32,7 +34,7 @@ function App() {
         <Route path="/publications" element={<Publications />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/contact" element={<ContactMe />} />
-        <Route path="/chatbot" element={<ChatbotPage />} /> 
+        <Route path="/Formation" element={<Formation />} /> 
       </Routes>
     </ThemeProvider>
   );

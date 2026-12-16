@@ -14,7 +14,7 @@ const LINKS = [
     { to: "/projects", text: "Projects", inside: true, to1: "projects" },
     { to: "/resume", text: "Resume", inside: false },
     { to: "/contact", text: "Contact", inside: false },
-    //{ to: "/chatbot", text: "My own chatbot", inside: false },
+    { to: "/formation", text: "Teaching Experience", inside: false },
 ];
 
 function openNav() {
@@ -84,14 +84,7 @@ const Navs = () => {
             <div className="nav-header" id="nav-header">
                 <nav className="navigation">
                     {/* Logo */}
-                    <NavLink to="/Abouabdallah/#home">
-                        <img
-                            src="/Abouabdallah/Images/signature.jpeg"
-                            alt="logo"
-                            className="logo"
-                            id="website-logo"
-                        />
-                    </NavLink>
+                    
                     {/* Nav Items */}
                     <ul className="nav-items">
                         {LINKS.map((item) => (

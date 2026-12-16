@@ -162,10 +162,7 @@ class About extends React.Component {
                                 <li><strong>MLOps & CI/CD:</strong> Experimenting with automated machine learning workflows, model deployment and continuous integration.</li>
                             </ul>
 
-                            <div className='column image-column' ref="box5">
-                                <p>Here is a <strong>DALL·E-generated</strong> technology stack image:</p>
-                                <img src='/Abouabdallah/Images/dale.png' alt='Anwar Abouabdallah - Data Scientist and Python Developer, Tech Stack' style={{ width: '50%', height: 'auto' }} />
-                            </div>
+                            
                         </div>
 
                         <h6><span className="section-title">Hobbies :</span></h6>
