@@ -13,6 +13,9 @@ import ContactMe from "./pages/ContactMe";
 
 import Formation from "./pages/formation";
 
+import RecruitmentForm from './components/RecruitmentForm';
+
+
 const theme = {
   mainColors: {
     black: "#f0f8ff", //#000000
@@ -35,6 +38,7 @@ function App() {
         <Route path="/projects" element={<Projects />} />
         <Route path="/contact" element={<ContactMe />} />
         <Route path="/Formation" element={<Formation />} /> 
+        <Route path="/recruitment" element={<RecruitmentForm />} />
       </Routes>
     </ThemeProvider>
   );
